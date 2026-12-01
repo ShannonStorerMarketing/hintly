@@ -1,0 +1,125 @@
+# Hintly Gift Catalog (Knowledge Base)
+
+How to use this catalog: every recommendation Hintly gives must come from an item in this catalog. Each item has an ID, a typical price range in US dollars, the interests and hints it matches, who it suits, and a "why it works" note. Prices are typical ranges, not live prices; always tell the user to check the current price at the retailer.
+
+Price bands: $ = under $25 | $$ = $25-$75 | $$$ = $75-$150 | $$$$ = over $150
+
+## FITNESS & SPORTS
+
+G001 | Pickleball paddle set (2 graphite paddles + balls) | $$ ($50-$90) | Matches: pickleball, new hobby, tennis, "wants to get active", retirees, couples | Why it works: pickleball is easy to learn and social; a 2-paddle set means they can bring a partner.
+G002 | Golf ball personalization kit / personalized golf balls (1 dozen) | $$ ($35-$60) | Matches: golf, dad, boss, "loses balls" | Why it works: practical consumable made personal with initials or a joke.
+G003 | Golf rangefinder (entry level) | $$$$ ($150-$250) | Matches: golf, "wants to improve", gadget lover | Why it works: the most-requested upgrade for regular golfers who don't have one.
+G004 | Massage gun (compact) | $$$ ($70-$130) | Matches: gym, running, sore muscles, CrossFit, "back hurts", athletes | Why it works: used daily after workouts; compact models travel well.
+G005 | Smart jump rope / weighted jump rope | $$ ($25-$60) | Matches: home workouts, boxing, "no time for the gym" | Why it works: a full workout in 10 minutes at home.
+G006 | Running belt + reflective vest bundle | $ ($18-$30) | Matches: running, marathon, early-morning runner | Why it works: safety plus phone storage; runners rarely buy these for themselves.
+G007 | Yoga mat (premium, non-slip) + strap | $$ ($45-$90) | Matches: yoga, pilates, stretching, "wants to be more flexible" | Why it works: upgrading from a cheap mat is a noticeable daily improvement.
+G008 | Fitness class pack gift card (local studio or ClassPass) | $$-$$$ ($30-$150) | Matches: "wants to try spin/barre/boxing", new to city, social | Why it works: lets them try classes without committing to a membership.
+G009 | Insulated water bottle (32-40 oz, name-engraved) | $ ($20-$45) | Matches: gym, hiking, teacher, nurse, coworker | Why it works: used every day; engraving makes a cheap gift personal.
+G010 | Wakeboard / water-sports dry bag + waterproof phone case | $ ($20-$40) | Matches: lake, boating, wakeboarding, surfing, beach | Why it works: protects phone and keys on the water.
+G011 | Tennis/pickleball ball machine rental or lesson gift card | $$$ ($60-$150) | Matches: "wants lessons", beginner, tennis | Why it works: experience gift that builds the hobby.
+
+## OUTDOORS & TRAVEL
+
+G020 | Hammock (portable, with tree straps) | $$ ($30-$70) | Matches: camping, hiking, college student, festivals, "loves the outdoors" | Why it works: sets up in 2 minutes anywhere.
+G021 | National Parks annual pass (America the Beautiful) | $$$ ($80) | Matches: national parks, road trips, hiking, "wants to travel more" | Why it works: covers entry for a full year at federal recreation sites.
+G022 | Packing cubes set + luggage tags | $ ($20-$40) | Matches: travel, frequent flyer, business travel, "always overpacks" | Why it works: makes every trip easier; low risk.
+G023 | Travel neck pillow (memory foam) + eye mask set | $ ($20-$45) | Matches: long flights, travel, nurse on night shift | Why it works: comfort upgrade travelers rarely splurge on.
+G024 | Scratch-off travel map poster | $ ($20-$35) | Matches: travel, "places I've been", newlyweds, graduates | Why it works: decor that grows with every trip.
+G025 | Airline lounge day pass or airline gift card | $$$ ($50-$150) | Matches: frequent flyer, aviation, "hates layovers", American Airlines fans | Why it works: turns a stressful travel day into a treat.
+G026 | Camping cookware kit (compact) | $$ ($30-$70) | Matches: camping, backpacking, scouts | Why it works: essential gear for anyone starting to camp.
+G027 | Weekend getaway experience (cabin / Airbnb gift card) | $$$$ ($150+) | Matches: "needs a break", anniversary, couples, new parents | Why it works: time away is what busy people want most.
+G028 | Portable power bank (20,000 mAh) | $$ ($25-$50) | Matches: travel, phone always dead, festivals, students | Why it works: solves a daily annoyance.
+
+## COOKING, FOOD & DRINK
+
+G040 | Cast-iron skillet (pre-seasoned, 12 inch) | $$ ($30-$60) | Matches: cooking, "wants to cook more", new apartment, steak | Why it works: lasts decades and gets better with use.
+G041 | Air fryer (compact) | $$$ ($60-$120) | Matches: busy, healthy eating, college, new apartment, "hates cooking" | Why it works: makes quick healthy meals easy.
+G042 | Specialty coffee subscription (3 months) | $$$ ($60-$100) | Matches: coffee lover, espresso, "drinks coffee all day", remote worker | Why it works: a gift that keeps arriving.
+G043 | Pour-over coffee kit (dripper, kettle, filters) | $$ ($40-$75) | Matches: coffee, "wants better coffee at home", minimalist | Why it works: a ritual upgrade for coffee drinkers.
+G044 | Hot sauce sampler / tasting set | $ ($20-$40) | Matches: spicy food, foodie, dad, grilling | Why it works: fun, shareable, easy to give.
+G045 | Grilling tool set + meat thermometer | $$ ($35-$70) | Matches: grilling, BBQ, smoker, dad, tailgating, Texas | Why it works: a thermometer is the #1 upgrade for home grillers.
+G046 | Local cooking class for two | $$$ ($80-$150) | Matches: couples, "wants to learn to cook", date night, foodie | Why it works: experience plus a new skill.
+G047 | Charcuterie board (personalized wood) | $$ ($35-$75) | Matches: hosting, wine, new homeowners, wedding | Why it works: used every time they entertain.
+G048 | Wine/whiskey tasting glasses set + aerator | $$ ($30-$60) | Matches: wine, whiskey, bourbon, hosting | Why it works: elevates something they already enjoy.
+G049 | Baking kit (stand mixer attachment or premium baking set) | $$-$$$ ($40-$120) | Matches: baking, sourdough, "Great British Bake Off" fan | Why it works: supports a hobby they already love.
+G050 | Matcha or loose-leaf tea set | $$ ($30-$60) | Matches: tea, matcha, wellness, "quitting coffee" | Why it works: a calming daily ritual.
+G051 | Gourmet snack box from their hometown or favorite city | $$ ($35-$70) | Matches: homesick, moved away, college student, nostalgia | Why it works: emotional gift tied to a place they love.
+
+## TECH & GADGETS
+
+G060 | Wireless earbuds (mid-range) | $$$ ($60-$150) | Matches: music, podcasts, gym, commuting, "lost earbuds" | Why it works: everyday use; replacing lost ones is a frequent want.
+G061 | Smart tracker tags (2-pack) | $$ ($30-$60) | Matches: "always loses keys/wallet", travel, forgetful | Why it works: solves a repeated frustration.
+G062 | Digital photo frame (Wi-Fi, family can send photos) | $$$ ($80-$150) | Matches: grandparents, parents, "misses the grandkids", long-distance family | Why it works: family can keep adding photos after it's given.
+G063 | E-reader | $$$ ($100-$150) | Matches: reading, books, book club, travel, "reads on phone" | Why it works: easier on eyes; holds thousands of books.
+G064 | Bluetooth speaker (waterproof) | $$ ($40-$100) | Matches: music, beach, pool, lake, parties | Why it works: goes everywhere.
+G065 | Instant camera + film pack | $$$ ($70-$120) | Matches: photography, parties, teens, college, scrapbooking | Why it works: physical photos feel special.
+G066 | Mechanical keyboard or ergonomic mouse | $$-$$$ ($40-$130) | Matches: remote work, gamer, programmer, "wrist hurts" | Why it works: used 8+ hours a day.
+G067 | Phone gimbal / ring light for content creation | $$ ($30-$80) | Matches: TikTok, YouTube, content creator, influencer, real estate agent | Why it works: better video with no skill needed.
+G068 | Smart plug + smart bulb starter kit | $$ ($30-$60) | Matches: new home, tech curious, "forgets to turn off lights" | Why it works: easy intro to smart home.
+
+## HOME & COMFORT
+
+G080 | Weighted blanket | $$$ ($60-$130) | Matches: trouble sleeping, stressed, cozy, reading, "always cold" | Why it works: comfort gift people rarely buy themselves.
+G081 | Candle subscription or luxury candle | $-$$ ($20-$60) | Matches: cozy, self-care, coworker, host gift, teacher | Why it works: safe, well-liked default.
+G082 | Indoor herb garden kit (self-watering) | $$ ($30-$75) | Matches: plants, cooking, apartment, "wants a garden" | Why it works: fresh herbs with no yard.
+G083 | Houseplant + nice planter | $-$$ ($20-$60) | Matches: plants, new apartment, plant parent, decor | Why it works: brightens a space; low maintenance options exist.
+G084 | Custom pet portrait (digital or canvas) | $$-$$$ ($40-$120) | Matches: dog/cat owner, "obsessed with their dog", pet passed away | Why it works: deeply personal and emotional.
+G085 | Luxury robe or slippers | $$ ($35-$75) | Matches: self-care, mom, new mom, cozy, spa | Why it works: daily comfort upgrade.
+G086 | Personalized address stamp or doormat | $$ ($30-$60) | Matches: new homeowners, just moved, housewarming, closing gift | Why it works: celebrates the new home specifically.
+G087 | Home cleaning service gift card | $$$ ($80-$150) | Matches: new parents, busy, "house is a mess", moving | Why it works: buys back time.
+G088 | Sunrise alarm clock | $$ ($35-$70) | Matches: hates mornings, night shift, trouble waking up | Why it works: gentler mornings.
+
+## BOOKS, LEARNING & GAMES
+
+G100 | Book from their favorite author/genre + bookmark | $ ($15-$30) | Matches: reading, book club, specific author mentioned | Why it works: thoughtful when tied to an author they named.
+G101 | Audiobook or reading subscription (3-6 months) | $$ ($30-$75) | Matches: commuter, busy, "no time to read", road trips | Why it works: reading while driving or working out.
+G102 | MasterClass / online course gift | $$$ ($120-$180/yr) | Matches: "wants to learn X", career growth, creative | Why it works: tied to a goal they mentioned.
+G103 | Board game (strategy or party) | $$ ($25-$60) | Matches: game night, friends, family, couples | Why it works: shared time together.
+G104 | 1,000-piece puzzle (custom photo option) | $ ($20-$40) | Matches: puzzles, grandparents, relaxing, family photo | Why it works: custom photo version is very personal.
+G105 | LEGO set for adults (botanical, architecture) | $$-$$$ ($40-$120) | Matches: LEGO, building, stress relief, architecture, flowers | Why it works: relaxing project that becomes decor.
+G106 | Language-learning subscription | $$ ($50-$90/yr) | Matches: "wants to learn Spanish/French", upcoming trip abroad | Why it works: directly supports a stated goal.
+G107 | Journal + nice pen set | $ ($20-$45) | Matches: journaling, writer, graduate, new job, planner | Why it works: encourages a habit they want.
+
+## STYLE & PERSONAL
+
+G120 | Personalized jewelry (initial or birthstone necklace) | $$-$$$ ($40-$150) | Matches: mom, partner, best friend, anniversary, Mother's Day | Why it works: sentimental and wearable daily.
+G121 | Quality leather wallet or card holder | $$ ($35-$75) | Matches: dad, partner, graduate, new job, "wallet falling apart" | Why it works: replaces a worn item.
+G122 | Watch (minimalist) | $$$-$$$$ ($100-$250) | Matches: graduation, promotion, milestone birthday | Why it works: classic milestone gift.
+G123 | Cozy sweatshirt from their college or team | $$ ($40-$70) | Matches: alumni, college football, sports fan, Baylor, SMU | Why it works: shows school or team pride.
+G124 | Skincare/spa set | $$ ($30-$75) | Matches: self-care, skincare, spa, stressed | Why it works: pampering they wouldn't buy themselves.
+G125 | Sunglasses (polarized) | $$-$$$ ($40-$150) | Matches: lake, boating, golf, driving, "broke their sunglasses" | Why it works: replaces something lost or broken.
+G126 | Monogrammed tote or weekender bag | $$-$$$ ($40-$120) | Matches: travel, teacher, nurse, weekend trips | Why it works: practical and personal.
+
+## EXPERIENCES
+
+G140 | Concert or show tickets (artist they mentioned) | $$$-$$$$ ($75-$250) | Matches: music, specific artist or band, theater, Broadway | Why it works: a memory, especially when you go together.
+G141 | Sports game tickets (their team) | $$$-$$$$ ($60-$250) | Matches: sports fan, Cowboys, Mavericks, Rangers, Stars, college team | Why it works: shared experience with their favorite team.
+G142 | Spa day / massage gift card | $$$ ($80-$150) | Matches: stressed, new mom, self-care, "back hurts" | Why it works: rest they won't schedule themselves.
+G143 | Pottery, painting, or wine-and-paint class | $$ ($40-$75) | Matches: creative, "wants to try pottery", date night, friends | Why it works: new skill plus a keepsake.
+G144 | Hot air balloon / flight lesson / indoor skydiving | $$$$ ($150-$300) | Matches: adventure, bucket list, aviation, thrill-seeker | Why it works: once-in-a-lifetime story.
+G145 | Restaurant gift card (their favorite spot) | $$-$$$ ($50-$150) | Matches: foodie, date night, "always talks about that restaurant" | Why it works: tied to a place they already love.
+G146 | Escape room or axe throwing for a group | $$ ($30-$50 per person) | Matches: friends, team building, competitive, birthday party | Why it works: fun group plan instead of a thing.
+
+## KIDS & TEENS (gift for a child, chosen by an adult)
+
+G160 | STEM building kit (robotics or circuits) | $$ ($30-$75) | Matches: kids 8-14, science, LEGO, curious | Why it works: educational and fun.
+G161 | Art supply set (markers, sketchbook) | $ ($20-$45) | Matches: drawing, creative kids, teens | Why it works: supports creativity.
+G162 | Kids' experience: zoo/aquarium membership | $$$ ($80-$150) | Matches: animals, families, "needs things to do on weekends" | Why it works: a year of outings.
+G163 | Sports gear for their sport (ball, glove, cleats bag) | $$ ($25-$70) | Matches: soccer, baseball, basketball kids | Why it works: supports their activity.
+
+## BABY, WEDDING & LIFE EVENTS
+
+G180 | Baby registry item or diaper fund contribution | $$-$$$ ($30-$150) | Matches: baby shower, new parents, pregnant friend | Why it works: gives what they actually need; check their registry first.
+G181 | Meal delivery gift card for new parents | $$$ ($75-$150) | Matches: new baby, surgery recovery, moving, grieving | Why it works: removes cooking during a hard stretch.
+G182 | Wedding registry item | varies | Matches: wedding, engagement | Why it works: always check the couple's registry before anything else.
+G183 | Custom star map / "night we met" print | $$ ($40-$80) | Matches: anniversary, engagement, couples, wedding | Why it works: marks a meaningful date.
+G184 | Graduation: professional padfolio + pen | $$ ($35-$75) | Matches: college graduate, new job, interviews | Why it works: useful the first week of work.
+G185 | Housewarming: closing gift basket (local treats, doormat) | $$-$$$ ($50-$150) | Matches: new homeowner, realtor client, mortgage client closing | Why it works: celebrates the milestone; personalize with local Dallas-area items.
+G186 | Sympathy: memorial plant or donation in their name | $$ ($30-$75) | Matches: loss, grief, pet passed away | Why it works: respectful and lasting.
+
+## LAST-MINUTE / DIGITAL (deliverable same day)
+
+G200 | Streaming subscription gift (3-12 months) | $$ ($30-$75) | Matches: TV, movies, "always talking about a show", last minute | Why it works: instant delivery by email.
+G201 | Food delivery gift card | $$ ($25-$75) | Matches: busy, college student, last minute | Why it works: instant and universally useful.
+G202 | Digital gift card to a favorite store | $$-$$$ ($25-$150) | Matches: hard to shop for, teens, last minute | Why it works: instant; add a personal note so it doesn't feel generic.
+G203 | Charitable donation in their name | $-$$$ (any) | Matches: "has everything", minimalist, causes they care about | Why it works: meaningful for people who don't want more stuff.
