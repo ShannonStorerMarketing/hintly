@@ -1,125 +1,150 @@
-# Hintly Gift Catalog (Knowledge Base)
+HINTLY GIFT CATALOG v2 (Knowledge Base)
 
-How to use this catalog: every recommendation Hintly gives must come from an item in this catalog. Each item has an ID, a typical price range in US dollars, the interests and hints it matches, who it suits, and a "why it works" note. Prices are typical ranges, not live prices; always tell the user to check the current price at the retailer.
+How to use: every gift Hintly recommends must come from this catalog. Each entry lists: ID | specific product or experience | approximate price range (USD, not live, always tell the user to check the current price) | hints it fits | how to make it personal | why it is thoughtful | a Shop link. Price ranges are approximate. The Shop link opens search results for that exact product (Amazon) or service (Google) so the user can compare ratings and reviews; always include it, copied exactly.
 
-Price bands: $ = under $25 | $$ = $25-$75 | $$$ = $75-$150 | $$$$ = over $150
+==================================================
+SECTION A. FITNESS, SPORTS & RECOVERY
+==================================================
+A01 | Selkirk SLK pickleball paddle (Neo or Evo line) + paddle cover | approx $70-$130 | "started pickleball", "borrowing a paddle", new social hobby | Add a paddle cover with their initials or a team nickname | Replacing a borrowed paddle says "you're really doing this" and invests in a hobby they chose. | Shop (search results with ratings and reviews): https://www.amazon.com/s?k=Selkirk+SLK+pickleball+paddle
+A02 | Pickleball starter set: 2 paddles + outdoor balls + carry bag | approx $50-$90 | pickleball with a partner or friends, beginner | Include a note inviting them to play with you | Two paddles turns the gift into time together. | Shop (search results with ratings and reviews): https://www.amazon.com/s?k=pickleball+paddle+set+2+paddles+balls+bag
+A03 | Pickleball lessons (3-pack at a local club or rec center) | approx $60-$150 | "wants to get better", competitive, beginner | Book the first lesson date for them | Builds the hobby with a skill, not just gear. | Shop (search results with ratings and reviews): https://www.google.com/search?q=pickleball+lessons+near+me
+A04 | Theragun Mini (compact percussion massager) | approx $150-$200 | sore after workouts, "back hurts", gardening, pickleball, runner | Frame it as recovery for the activity they love, not as an age thing | Daily-use relief for a complaint they mentioned out loud. | Shop (search results with ratings and reviews): https://www.amazon.com/s?k=Theragun+Mini
+A05 | Hypervolt Go 2 or similar compact massage gun | approx $100-$130 | same as A04, tighter budget | Same framing as A04 | Budget alternative to A04 with the same benefit. | Shop (search results with ratings and reviews): https://www.amazon.com/s?k=Hypervolt+Go+2
+A06 | Heated back and shoulder wrap (microwavable or plug-in) | approx $25-$50 | "back hurts", gardening, desk job, cold | Pair with a favorite tea | Low-cost comfort for an ache they mentioned. | Shop (search results with ratings and reviews): https://www.amazon.com/s?k=heated+back+shoulder+wrap
+A07 | Gardener's kneeling bench + padded gloves | approx $35-$60 | gardening AND back or knee pain | Add a packet of seeds for something they love | Lets them keep gardening with less strain; solves the real problem behind the complaint. | Shop (search results with ratings and reviews): https://www.amazon.com/s?k=garden+kneeler+seat+bench
+A08 | Shokz OpenRun Pro open-ear sport headphones | approx $130-$180 | runner, "lost AirPods at the gym", training for a race | Note: they stay on while running and keep ears open to traffic | Solves the lost-earbuds problem AND fits race training; smarter than replacing the same earbuds. | Shop (search results with ratings and reviews): https://www.amazon.com/s?k=Shokz+OpenRun+Pro
+A09 | goodr running sunglasses (no-slip, no-bounce) | approx $25-$35 | runner, first half marathon, outdoor workouts | Pick a pair with a funny name that fits them | Cheap, fun, and actually useful on long runs. | Shop (search results with ratings and reviews): https://www.amazon.com/s?k=goodr+running+sunglasses
+A10 | SPIbelt or Nathan running belt + race-day kit (gels, anti-chafe) | approx $25-$45 | training for a race, long runs | Write "for mile 10" on the gel pack | Shows you know what their training actually feels like. | Shop (search results with ratings and reviews): https://www.amazon.com/s?k=SPIbelt+running+belt
+A11 | Race entry fee for their target race | approx $50-$150 | "wants to run a half/full marathon", "thinking about signing up" | Present it as "you're in" with the race date | Turns an intention into a commitment, and you'll be at the finish line. | Shop (search results with ratings and reviews): https://www.google.com/search?q=half+marathon+races+near+me
+A12 | Race medal and bib display hanger, engraved | approx $30-$50 | finished or training for a race | Engrave the race name and goal time | Celebrates the accomplishment after the race. | Shop (search results with ratings and reviews): https://www.amazon.com/s?k=race+medal+bib+display+hanger+engraved
+A13 | Garmin Forerunner 165 GPS running watch | approx $250-$300 | serious runner, training plan, data lover | Pair with their first race date | Big-ticket upgrade for a committed runner. | Shop (search results with ratings and reviews): https://www.amazon.com/s?k=Garmin+Forerunner+165
+A14 | Titleist Pro V1 golf balls, personalized (1 dozen) | approx $55-$70 | golfer, "loses balls", dad, boss | Print initials or an inside joke | Premium version of something they use every round. | Shop (search results with ratings and reviews): https://www.amazon.com/s?k=Titleist+Pro+V1+personalized+golf+balls
+A15 | Bushnell golf laser rangefinder | approx $150-$300 | golfer who wants to improve | Include a scorecard from their favorite course | The most-wanted upgrade for regular golfers. | Shop (search results with ratings and reviews): https://www.amazon.com/s?k=Bushnell+golf+rangefinder
+A16 | Topgolf gift card or reserved bay for a group | approx $50-$150 | golf, friends, competitive, birthday plan | Invite the friends too | A fun group plan instead of an object. | Shop (search results with ratings and reviews): https://www.google.com/search?q=Topgolf+gift+card
+A17 | Owala FreeSip or Hydro Flask water bottle | approx $28-$45 | gym, hiking, teacher, nurse, coworker | Add stickers that fit their interests | Used every day; safe and liked. | Shop (search results with ratings and reviews): https://www.amazon.com/s?k=Owala+FreeSip+water+bottle
+A18 | Manduka PRO yoga mat | approx $110-$140 | yoga, pilates, "my mat is sliding" | Add a strap and a class pass | A lifetime mat upgrade they won't buy themselves. | Shop (search results with ratings and reviews): https://www.amazon.com/s?k=Manduka+PRO+yoga+mat
+A19 | Fitness class pack (local studio, barre, spin, boxing) | approx $60-$150 | "wants to try X class", new to town | Go to the first class with them | Lowers the barrier to something they said they wanted to try. | Shop (search results with ratings and reviews): https://www.google.com/search?q=ClassPass+gift+card
 
-## FITNESS & SPORTS
+==================================================
+SECTION B. COFFEE, FOOD & DRINK
+==================================================
+B01 | Coffee from a roaster in a city they miss or loved visiting (for Austin: roasters such as Cuvée Coffee or Merit Coffee; for any city: search that city's best-known local roaster) | approx $18-$40 per bag | "still talks about the coffee from our trip", nostalgia for a city | Add a photo from that trip | Turns a memory you shared into something they can taste again. Very thoughtful when the hint is about a shared trip. | Shop (search results with ratings and reviews): https://www.google.com/search?q=Cuvee+Coffee+Austin+buy+beans+online
+B02 | Specialty coffee subscription (Trade or a single roaster), 3 months | approx $50-$90 | coffee lover, tries new beans, remote worker | Pick roasts that match what they like | A gift that keeps arriving. | Shop (search results with ratings and reviews): https://www.google.com/search?q=Trade+coffee+gift+subscription
+B03 | Fellow Stagg EKG electric pour-over kettle | approx $150-$170 | serious coffee or tea drinker, pour-over | Pair with their favorite beans | Beautiful daily-use upgrade. | Shop (search results with ratings and reviews): https://www.amazon.com/s?k=Fellow+Stagg+EKG+electric+kettle
+B04 | Ember Mug 2 (keeps coffee at a set temperature) | approx $100-$150 | "my coffee always gets cold", busy parent, remote worker | Note: "for all the coffee you forget about" | Solves a tiny daily annoyance they complain about. | Shop (search results with ratings and reviews): https://www.amazon.com/s?k=Ember+Mug+2
+B05 | AeroPress coffee maker | approx $35-$45 | coffee lover, travel, small kitchen | Include beans from B01 | Small, cheap, loved by coffee people. | Shop (search results with ratings and reviews): https://www.amazon.com/s?k=AeroPress+coffee+maker
+B06 | Chemex pour-over + filters | approx $45-$60 | wants better coffee at home, design lover | Include a local roaster's bag | Classic, looks good on the counter. | Shop (search results with ratings and reviews): https://www.amazon.com/s?k=Chemex+pour+over+coffee+maker
+B07 | ThermoWorks Thermapen ONE instant-read thermometer | approx $100-$115 | grilling, smoking brisket, steak, home cook | Engraving not needed; add a rub | The tool pitmasters actually use; precise and fast. | Shop (search results with ratings and reviews): https://www.google.com/search?q=ThermoWorks+Thermapen+ONE
+B08 | MEATER Plus wireless meat thermometer | approx $80-$120 | smoking brisket, long cooks, gadget lover | Pair with butcher paper | Lets them monitor a 12-hour brisket from the couch. | Shop (search results with ratings and reviews): https://www.amazon.com/s?k=MEATER+Plus+wireless+meat+thermometer
+B09 | Meat Church BBQ rub set (Texas-made) + pink butcher paper roll | approx $35-$60 | Texas BBQ, smoking brisket, dad | Write "for the next brisket" on the tag | Specific to the hobby, not generic "grill stuff". | Shop (search results with ratings and reviews): https://www.amazon.com/s?k=Meat+Church+BBQ+rub+set
+B10 | "Franklin Barbecue: A Meat-Smoking Manifesto" by Aaron Franklin | approx $20-$30 | smoking brisket, Texas BBQ fan | Add a note about a brisket you want to try together | The go-to book for brisket people. | Shop (search results with ratings and reviews): https://www.amazon.com/s?k=Franklin+Barbecue+A+Meat-Smoking+Manifesto
+B11 | Marcato Atlas 150 pasta machine | approx $70-$100 | "wants to learn to make pasta", Italian food, home cook | Pair with good flour and a recipe card | Directly supports a stated goal. | Shop (search results with ratings and reviews): https://www.amazon.com/s?k=Marcato+Atlas+150+pasta+machine
+B12 | Pasta-making or cooking class for two | approx $80-$180 | wants to learn to cook, couples, date night, foodie | Book a date and go together | Experience plus a new skill, shared. | Shop (search results with ratings and reviews): https://www.google.com/search?q=pasta+making+class+for+two+near+me
+B13 | Lodge cast-iron skillet (12 inch) | approx $25-$40 | new apartment, starting to cook, steak | Add a written family recipe | Lasts a lifetime; great first "real" pan. | Shop (search results with ratings and reviews): https://www.amazon.com/s?k=Lodge+cast+iron+skillet+12+inch
+B14 | Salt, Fat, Acid, Heat cookbook by Samin Nosrat | approx $25-$35 | learning to cook, foodie | Mark your favorite page | Teaches how to cook, not just recipes. | Shop (search results with ratings and reviews): https://www.amazon.com/s?k=Salt+Fat+Acid+Heat+Samin+Nosrat
+B15 | Truff hot sauce set | approx $25-$40 | spicy food, foodie, Secret Santa | none needed | Feels fancy at a coworker price. | Shop (search results with ratings and reviews): https://www.amazon.com/s?k=Truff+hot+sauce+gift+set
+B16 | Ooni Koda 12 pizza oven | approx $300-$400 | pizza obsessed, backyard, hosting | Throw a pizza night | Big splurge for a backyard cook. | Shop (search results with ratings and reviews): https://www.amazon.com/s?k=Ooni+Koda+12+pizza+oven
+B17 | Local restaurant gift card (the place they keep mentioning) | approx $50-$150 | "always talks about that restaurant", date night | Write in the card when you'll babysit or join | Tied to a specific place they already love. | Shop (search results with ratings and reviews): https://www.google.com/search?q=restaurant+gift+cards+near+me
+B18 | Matcha starter kit (bamboo whisk, bowl, ceremonial matcha) | approx $40-$70 | tea, matcha, cutting back on coffee, wellness | Include a cute mug | A calm daily ritual. | Shop (search results with ratings and reviews): https://www.amazon.com/s?k=matcha+starter+kit+bamboo+whisk+bowl
 
-G001 | Pickleball paddle set (2 graphite paddles + balls) | $$ ($50-$90) | Matches: pickleball, new hobby, tennis, "wants to get active", retirees, couples | Why it works: pickleball is easy to learn and social; a 2-paddle set means they can bring a partner.
-G002 | Golf ball personalization kit / personalized golf balls (1 dozen) | $$ ($35-$60) | Matches: golf, dad, boss, "loses balls" | Why it works: practical consumable made personal with initials or a joke.
-G003 | Golf rangefinder (entry level) | $$$$ ($150-$250) | Matches: golf, "wants to improve", gadget lover | Why it works: the most-requested upgrade for regular golfers who don't have one.
-G004 | Massage gun (compact) | $$$ ($70-$130) | Matches: gym, running, sore muscles, CrossFit, "back hurts", athletes | Why it works: used daily after workouts; compact models travel well.
-G005 | Smart jump rope / weighted jump rope | $$ ($25-$60) | Matches: home workouts, boxing, "no time for the gym" | Why it works: a full workout in 10 minutes at home.
-G006 | Running belt + reflective vest bundle | $ ($18-$30) | Matches: running, marathon, early-morning runner | Why it works: safety plus phone storage; runners rarely buy these for themselves.
-G007 | Yoga mat (premium, non-slip) + strap | $$ ($45-$90) | Matches: yoga, pilates, stretching, "wants to be more flexible" | Why it works: upgrading from a cheap mat is a noticeable daily improvement.
-G008 | Fitness class pack gift card (local studio or ClassPass) | $$-$$$ ($30-$150) | Matches: "wants to try spin/barre/boxing", new to city, social | Why it works: lets them try classes without committing to a membership.
-G009 | Insulated water bottle (32-40 oz, name-engraved) | $ ($20-$45) | Matches: gym, hiking, teacher, nurse, coworker | Why it works: used every day; engraving makes a cheap gift personal.
-G010 | Wakeboard / water-sports dry bag + waterproof phone case | $ ($20-$40) | Matches: lake, boating, wakeboarding, surfing, beach | Why it works: protects phone and keys on the water.
-G011 | Tennis/pickleball ball machine rental or lesson gift card | $$$ ($60-$150) | Matches: "wants lessons", beginner, tennis | Why it works: experience gift that builds the hobby.
+==================================================
+SECTION C. TECH & GADGETS
+==================================================
+C01 | Apple AirTag (1 or 4 pack) | approx $29-$100 | "always loses keys/wallet/AirPods case", travel | Add a keyring in their color | Fixes the repeated "where is my..." moment. | Shop (search results with ratings and reviews): https://www.amazon.com/s?k=Apple+AirTag+4+pack
+C02 | AirPods 4 | approx $130-$180 | lost or broken AirPods, iPhone user, commuter | Engrave initials (free from Apple) | Direct replacement when the hint is clear. If they run a lot, A08 may be smarter. | Shop (search results with ratings and reviews): https://www.amazon.com/s?k=Apple+AirPods+4
+C03 | Aura Carver digital photo frame | approx $150-$180 | grandparents, parents, long-distance family, "misses the grandkids" | Preload 50 family photos and invite siblings to add more | Keeps giving: family adds photos all year. | Shop (search results with ratings and reviews): https://www.google.com/search?q=Aura+Carver+digital+photo+frame
+C04 | Kindle Paperwhite | approx $150-$170 | reader, book club, travel, reads on phone at night | Preload a book they mentioned | Easier on the eyes; carries a library. | Shop (search results with ratings and reviews): https://www.amazon.com/s?k=Kindle+Paperwhite
+C05 | Fujifilm Instax Mini 12 + film | approx $80-$110 | photos, parties, teens, college, scrapbook | Include a small photo album | Physical photos feel special. | Shop (search results with ratings and reviews): https://www.amazon.com/s?k=Fujifilm+Instax+Mini+12
+C06 | Bose SoundLink Flex or JBL Clip 5 waterproof speaker | approx $60-$150 | lake, pool, beach, tailgating | Make a shared playlist | Goes everywhere they have fun. | Shop (search results with ratings and reviews): https://www.amazon.com/s?k=Bose+SoundLink+Flex
+C07 | Logitech MX Master 3S mouse | approx $90-$100 | remote worker, "wrist hurts", designer | none needed | Comfort upgrade used 8 hours a day. | Shop (search results with ratings and reviews): https://www.amazon.com/s?k=Logitech+MX+Master+3S
+C08 | Anker portable charger (10,000-20,000 mAh) | approx $25-$50 | phone always dead, festivals, travel, students | none needed | Solves a daily annoyance; good coworker gift. | Shop (search results with ratings and reviews): https://www.amazon.com/s?k=Anker+portable+charger+20000mAh
+C09 | Audio-Technica AT-LP60X turntable + a vinyl record by their favorite artist | approx $150-$200 | music lover, "wants a record player", nostalgic | Choose the album they loved in high school | Sentimental and decor. | Shop (search results with ratings and reviews): https://www.amazon.com/s?k=Audio-Technica+AT-LP60X+turntable
+C10 | Vinyl record of an artist they mentioned | approx $25-$40 | already has a turntable, favorite band | Add the concert ticket stub if you went together | Specific and personal at a low price. | Shop (search results with ratings and reviews): https://www.amazon.com/s?k=vinyl+records
+C11 | Hatch Restore 2 sunrise alarm and sleep machine | approx $150-$170 | hates mornings, bad sleep, night routine | none needed | Gentler mornings, better wind-down. | Shop (search results with ratings and reviews): https://www.amazon.com/s?k=Hatch+Restore+2
 
-## OUTDOORS & TRAVEL
+==================================================
+SECTION D. HOME, COMFORT & SELF-CARE
+==================================================
+D01 | Barefoot Dreams CozyChic throw blanket | approx $100-$150 | cozy, always cold, new home, mom | Pick their favorite color | The "softest blanket" people actually rave about. | Shop (search results with ratings and reviews): https://www.amazon.com/s?k=Barefoot+Dreams+CozyChic+throw
+D02 | Gravity weighted blanket | approx $150-$250 | stress, trouble sleeping, anxious season | Gentle framing: "for better sleep" | Comfort for a hard season. | Shop (search results with ratings and reviews): https://www.amazon.com/s?k=Gravity+weighted+blanket
+D03 | UGG Scuffette II or similar shearling slippers | approx $80-$110 | always cold feet, cozy, mom | none needed | Daily comfort they won't buy themselves. | Shop (search results with ratings and reviews): https://www.amazon.com/s?k=UGG+Scuffette+II+slipper
+D04 | Slip silk pillowcase | approx $80-$95 | skincare, hair care, beauty lover | none needed | Luxury feel, everyday use. | Shop (search results with ratings and reviews): https://www.amazon.com/s?k=Slip+silk+pillowcase
+D05 | Aesop hand wash and balm duo | approx $70-$90 | new home, design lover, host gift | none needed | Elevated everyday item. | Shop (search results with ratings and reviews): https://www.google.com/search?q=Aesop+hand+wash+and+balm+duo
+D06 | AeroGarden Harvest indoor herb garden | approx $100-$165 | apartment with no yard, wants plants, cooking with herbs | Start it with basil and include a pasta recipe | Fresh herbs with no yard. | Shop (search results with ratings and reviews): https://www.amazon.com/s?k=AeroGarden+Harvest
+D07 | Bloomscape or The Sill potted plant (pothos, snake plant, ZZ) | approx $40-$90 | first apartment, plant beginner, "wants plants" | Choose a low-light, hard-to-kill plant | Instant life in a new space; easy to care for. | Shop (search results with ratings and reviews): https://www.google.com/search?q=Bloomscape+plant+delivery
+D08 | Personalized cutting board with a family recipe in the original handwriting | approx $50-$90 | family recipes, grandparent, wedding, new home | Use a scan of grandma's recipe card | Turns a family memory into an heirloom. | Shop (search results with ratings and reviews): https://www.google.com/search?q=personalized+cutting+board+handwritten+recipe
+D09 | Custom house portrait or "first home" print | approx $40-$120 | new homeowners, just closed, housewarming | Include the closing date | Celebrates the milestone specifically. | Shop (search results with ratings and reviews): https://www.google.com/search?q=custom+house+portrait+illustration
+D10 | Home cleaning service (one deep clean) | approx $120-$200 | new parents, moving, overwhelmed, busy season | Schedule it for a week they need it | Buys back time when they need it most. | Shop (search results with ratings and reviews): https://www.google.com/search?q=home+deep+cleaning+service+gift+certificate+near+me
+D11 | Calm or Headspace annual subscription | approx $60-$70 | stress, wants to meditate, sleep trouble | none needed | Supports a wellness goal they mentioned. | Shop (search results with ratings and reviews): https://www.google.com/search?q=Calm+app+gift+subscription
+D12 | Bala Bangles (wearable weights) | approx $50-$60 | pilates, walking, home workouts | none needed | Trendy and actually used. | Shop (search results with ratings and reviews): https://www.amazon.com/s?k=Bala+Bangles
 
-G020 | Hammock (portable, with tree straps) | $$ ($30-$70) | Matches: camping, hiking, college student, festivals, "loves the outdoors" | Why it works: sets up in 2 minutes anywhere.
-G021 | National Parks annual pass (America the Beautiful) | $$$ ($80) | Matches: national parks, road trips, hiking, "wants to travel more" | Why it works: covers entry for a full year at federal recreation sites.
-G022 | Packing cubes set + luggage tags | $ ($20-$40) | Matches: travel, frequent flyer, business travel, "always overpacks" | Why it works: makes every trip easier; low risk.
-G023 | Travel neck pillow (memory foam) + eye mask set | $ ($20-$45) | Matches: long flights, travel, nurse on night shift | Why it works: comfort upgrade travelers rarely splurge on.
-G024 | Scratch-off travel map poster | $ ($20-$35) | Matches: travel, "places I've been", newlyweds, graduates | Why it works: decor that grows with every trip.
-G025 | Airline lounge day pass or airline gift card | $$$ ($50-$150) | Matches: frequent flyer, aviation, "hates layovers", American Airlines fans | Why it works: turns a stressful travel day into a treat.
-G026 | Camping cookware kit (compact) | $$ ($30-$70) | Matches: camping, backpacking, scouts | Why it works: essential gear for anyone starting to camp.
-G027 | Weekend getaway experience (cabin / Airbnb gift card) | $$$$ ($150+) | Matches: "needs a break", anniversary, couples, new parents | Why it works: time away is what busy people want most.
-G028 | Portable power bank (20,000 mAh) | $$ ($25-$50) | Matches: travel, phone always dead, festivals, students | Why it works: solves a daily annoyance.
+==================================================
+SECTION E. STYLE & PERSONAL
+==================================================
+E01 | Bellroy Hide & Seek leather wallet | approx $70-$100 | "wallet is falling apart", dad, partner | Slip a photo or a $2 bill inside | Replaces a worn item with a better version. | Shop (search results with ratings and reviews): https://www.amazon.com/s?k=Bellroy+Hide+and+Seek+wallet
+E02 | Ridge minimalist wallet | approx $100-$150 | minimalist, tech lover, bulky wallet | none needed | Modern upgrade for someone who likes gear. | Shop (search results with ratings and reviews): https://www.amazon.com/s?k=Ridge+wallet
+E03 | Mejuri or Kendra Scott birthstone or initial necklace | approx $60-$200 | mom, partner, best friend, milestone | Use a child's birthstone for a mom | Wearable and sentimental. | Shop (search results with ratings and reviews): https://www.google.com/search?q=Mejuri+birthstone+necklace
+E04 | Costa or Maui Jim polarized sunglasses | approx $150-$250 | lake, boating, fishing, golf | none needed | High-end version of a need for water lovers. | Shop (search results with ratings and reviews): https://www.amazon.com/s?k=Costa+del+Mar+polarized+sunglasses
+E05 | Team jersey or cap (Texas Rangers, Dallas Cowboys, Mavericks, Stars, or their college) | approx $40-$150 | sports fan, alumni | Add the player they always mention | Shows team pride; pair with tickets (F02). | Shop (search results with ratings and reviews): https://www.google.com/search?q=Texas+Rangers+jersey
+E06 | Monogrammed weekender bag | approx $80-$150 | weekend trips, travel, new job | Monogram initials | Practical and personal. | Shop (search results with ratings and reviews): https://www.amazon.com/s?k=monogrammed+weekender+bag
 
-## COOKING, FOOD & DRINK
+==================================================
+SECTION F. EXPERIENCES
+==================================================
+F01 | Concert tickets for an artist they mentioned | approx $75-$300 | music, favorite band, "they're touring" | Go together | A memory, not a thing. | Shop (search results with ratings and reviews): https://www.google.com/search?q=concert+tickets+near+me
+F02 | Sports tickets (e.g., Texas Rangers game at Globe Life Field, Cowboys, Mavericks, Stars) | approx $40-$300 | sports fan, "wants to take someone to a game" | If the hint is "wants to take Mom to a game", buy TWO tickets so they can go together | Makes a plan they mentioned happen. | Shop (search results with ratings and reviews): https://www.google.com/search?q=Texas+Rangers+tickets
+F03 | Pottery wheel class (local studio) | approx $60-$120 per person | "wants to try pottery", creative, date night | Book for two | New skill plus a keepsake. | Shop (search results with ratings and reviews): https://www.google.com/search?q=pottery+wheel+class+near+me
+F04 | Spa massage gift certificate | approx $90-$160 | stressed, new mom, sore back | Book it on a day off | Rest they won't schedule themselves. | Shop (search results with ratings and reviews): https://www.google.com/search?q=spa+massage+gift+certificate+near+me
+F05 | Hot air balloon ride or indoor skydiving | approx $150-$300 | bucket list, adventure, milestone birthday | Plan the day around it | Once-in-a-lifetime story. | Shop (search results with ratings and reviews): https://www.google.com/search?q=hot+air+balloon+ride+near+me
+F06 | Escape room or axe throwing for a group | approx $30-$50 per person | friends, team, birthday plan, competitive | Invite their friends | Fun group memory. | Shop (search results with ratings and reviews): https://www.google.com/search?q=escape+room+near+me
+F07 | Airbnb gift card for a weekend getaway | approx $150-$400 | "needs a break", anniversary, new parents | Offer to watch the kids or pets | Time away is what busy people want most. | Shop (search results with ratings and reviews): https://www.google.com/search?q=Airbnb+gift+card
+F08 | America the Beautiful National Parks annual pass | approx $80 | national parks, road trips, hiking | Add a park they keep mentioning | A year of trips. | Shop (search results with ratings and reviews): https://www.google.com/search?q=America+the+Beautiful+National+Parks+pass+buy
+F09 | MasterClass annual membership | approx $120-$240 | "wants to learn X" (cooking, writing, photography) | Point them to the class that matches their goal | Directly supports a stated goal. | Shop (search results with ratings and reviews): https://www.google.com/search?q=MasterClass+gift+membership
+F10 | Fender Play or guitar lessons | approx $100-$150/yr | "wants to learn guitar", owns an untouched guitar | Tune their guitar and leave it out | Gets a dusty goal moving. | Shop (search results with ratings and reviews): https://www.google.com/search?q=Fender+Play+gift+subscription
 
-G040 | Cast-iron skillet (pre-seasoned, 12 inch) | $$ ($30-$60) | Matches: cooking, "wants to cook more", new apartment, steak | Why it works: lasts decades and gets better with use.
-G041 | Air fryer (compact) | $$$ ($60-$120) | Matches: busy, healthy eating, college, new apartment, "hates cooking" | Why it works: makes quick healthy meals easy.
-G042 | Specialty coffee subscription (3 months) | $$$ ($60-$100) | Matches: coffee lover, espresso, "drinks coffee all day", remote worker | Why it works: a gift that keeps arriving.
-G043 | Pour-over coffee kit (dripper, kettle, filters) | $$ ($40-$75) | Matches: coffee, "wants better coffee at home", minimalist | Why it works: a ritual upgrade for coffee drinkers.
-G044 | Hot sauce sampler / tasting set | $ ($20-$40) | Matches: spicy food, foodie, dad, grilling | Why it works: fun, shareable, easy to give.
-G045 | Grilling tool set + meat thermometer | $$ ($35-$70) | Matches: grilling, BBQ, smoker, dad, tailgating, Texas | Why it works: a thermometer is the #1 upgrade for home grillers.
-G046 | Local cooking class for two | $$$ ($80-$150) | Matches: couples, "wants to learn to cook", date night, foodie | Why it works: experience plus a new skill.
-G047 | Charcuterie board (personalized wood) | $$ ($35-$75) | Matches: hosting, wine, new homeowners, wedding | Why it works: used every time they entertain.
-G048 | Wine/whiskey tasting glasses set + aerator | $$ ($30-$60) | Matches: wine, whiskey, bourbon, hosting | Why it works: elevates something they already enjoy.
-G049 | Baking kit (stand mixer attachment or premium baking set) | $$-$$$ ($40-$120) | Matches: baking, sourdough, "Great British Bake Off" fan | Why it works: supports a hobby they already love.
-G050 | Matcha or loose-leaf tea set | $$ ($30-$60) | Matches: tea, matcha, wellness, "quitting coffee" | Why it works: a calming daily ritual.
-G051 | Gourmet snack box from their hometown or favorite city | $$ ($35-$70) | Matches: homesick, moved away, college student, nostalgia | Why it works: emotional gift tied to a place they love.
+==================================================
+SECTION G. SENTIMENTAL & MEMORY GIFTS
+==================================================
+G01 | Storyworth annual subscription (weekly story prompts, printed into a hardcover book) | approx $99-$140 | parents, grandparents, "I wish I knew their stories", milestone birthday | Add your own first question | Captures family stories forever; ideal for parents who "don't need anything". | Shop (search results with ratings and reviews): https://www.google.com/search?q=Storyworth+gift
+G02 | Custom photo book (Artifact Uprising or Shutterfly) of a shared trip or year | approx $40-$120 | trips together, nostalgia, anniversary, best friend | Write captions with inside jokes | Shows effort and memory. | Shop (search results with ratings and reviews): https://www.google.com/search?q=Artifact+Uprising+photo+book
+G03 | Custom star map of a meaningful night | approx $40-$80 | anniversary, engagement, couples | Use the date and city you met | Marks a date only you two share. | Shop (search results with ratings and reviews): https://www.google.com/search?q=custom+star+map+print
+G04 | Framed print of a place that matters (hometown, college town, trip city) | approx $35-$90 | moved away, homesick, college alumni, trip | Mark the exact spot of a memory | Turns a place into decor with meaning. | Shop (search results with ratings and reviews): https://www.google.com/search?q=custom+city+map+print
+G05 | Handwritten "52 reasons" or "open when" letters | approx $0-$25 | partner, best friend, long distance, tight budget | Write real, specific memories | Costs little, means a lot. | Shop (search results with ratings and reviews): https://www.amazon.com/s?k=open+when+letters+kit
+G06 | Custom pet portrait (Crown & Paw or a local artist) | approx $40-$120 | "obsessed with their dog", pet passed away | Use their favorite photo of the pet | Deeply personal. | Shop (search results with ratings and reviews): https://www.google.com/search?q=Crown+and+Paw+custom+pet+portrait
 
-## TECH & GADGETS
+==================================================
+SECTION H. GOOD UNDER $30 (coworkers, Secret Santa, teachers)
+==================================================
+H01 | Small low-light plant in a nice pot (pothos or snake plant) | approx $20-$30 | new apartment, plants, desk | Pick a pot in their color | Brightens a space; easy care. | Shop (search results with ratings and reviews): https://www.google.com/search?q=pothos+plant+in+pot+delivery
+H02 | Jellycat plush (seasonal or food characters) | approx $20-$30 | fun, cute, playful coworker | Pick one tied to a food they love | A trendy gift people genuinely want. | Shop (search results with ratings and reviews): https://www.google.com/search?q=Jellycat+plush
+H03 | Truff mini hot sauce trio or local hot sauce | approx $20-$30 | spicy food | none needed | Fancy at a low price. | Shop (search results with ratings and reviews): https://www.amazon.com/s?k=Truff+hot+sauce+mini+trio
+H04 | Book light + paperback by an author they mentioned | approx $20-$30 | reader | Mark a favorite passage | Thoughtful when the author came from a hint. | Shop (search results with ratings and reviews): https://www.amazon.com/s?k=clip+on+book+light
+H05 | Owala FreeSip bottle | approx $28-$35 | gym, desk, teacher | Add a sticker | Practical and popular. | Shop (search results with ratings and reviews): https://www.amazon.com/s?k=Owala+FreeSip
+H06 | Local candle from a Dallas or Texas maker | approx $20-$35 | cozy, new apartment, coworker | Choose a scent tied to a place they love | Local and personal. | Shop (search results with ratings and reviews): https://www.google.com/search?q=Texas+made+candle
+H07 | Codenames or another quick party game | approx $20-$25 | game nights, friends | Write "first game at my place" | Shared fun. | Shop (search results with ratings and reviews): https://www.amazon.com/s?k=Codenames+board+game
 
-G060 | Wireless earbuds (mid-range) | $$$ ($60-$150) | Matches: music, podcasts, gym, commuting, "lost earbuds" | Why it works: everyday use; replacing lost ones is a frequent want.
-G061 | Smart tracker tags (2-pack) | $$ ($30-$60) | Matches: "always loses keys/wallet", travel, forgetful | Why it works: solves a repeated frustration.
-G062 | Digital photo frame (Wi-Fi, family can send photos) | $$$ ($80-$150) | Matches: grandparents, parents, "misses the grandkids", long-distance family | Why it works: family can keep adding photos after it's given.
-G063 | E-reader | $$$ ($100-$150) | Matches: reading, books, book club, travel, "reads on phone" | Why it works: easier on eyes; holds thousands of books.
-G064 | Bluetooth speaker (waterproof) | $$ ($40-$100) | Matches: music, beach, pool, lake, parties | Why it works: goes everywhere.
-G065 | Instant camera + film pack | $$$ ($70-$120) | Matches: photography, parties, teens, college, scrapbooking | Why it works: physical photos feel special.
-G066 | Mechanical keyboard or ergonomic mouse | $$-$$$ ($40-$130) | Matches: remote work, gamer, programmer, "wrist hurts" | Why it works: used 8+ hours a day.
-G067 | Phone gimbal / ring light for content creation | $$ ($30-$80) | Matches: TikTok, YouTube, content creator, influencer, real estate agent | Why it works: better video with no skill needed.
-G068 | Smart plug + smart bulb starter kit | $$ ($30-$60) | Matches: new home, tech curious, "forgets to turn off lights" | Why it works: easy intro to smart home.
+==================================================
+SECTION I. KIDS
+==================================================
+I01 | KiwiCo crate subscription (3 months) | approx $75-$90 | curious kids, science, crafts | Choose the line for their age | Monthly surprise that teaches. | Shop (search results with ratings and reviews): https://www.google.com/search?q=KiwiCo+gift+subscription
+I02 | Magna-Tiles starter set | approx $50-$80 | young kids 3-8, building | none needed | Open-ended play kids return to. | Shop (search results with ratings and reviews): https://www.amazon.com/s?k=Magna-Tiles+starter+set
+I03 | LEGO set in their current obsession (space, animals, Minecraft) | approx $30-$100 | LEGO, a specific theme they mentioned | Build it together | Matches what they're into right now. | Shop (search results with ratings and reviews): https://www.amazon.com/s?k=LEGO+sets
+I04 | Yoto Mini audio player + cards | approx $70-$100 | screen-free, stories, bedtime | Add a card with a book they love | Screen-free storytelling. | Shop (search results with ratings and reviews): https://www.amazon.com/s?k=Yoto+Mini
 
-## HOME & COMFORT
+==================================================
+SECTION J. LIFE EVENTS
+==================================================
+J01 | New parents: meal delivery credit (DoorDash, local meal service) | approx $75-$150 | new baby, surgery recovery, grief | Schedule for the first weeks home | Removes cooking during a hard stretch. | Shop (search results with ratings and reviews): https://www.google.com/search?q=DoorDash+gift+card
+J02 | New parents: Hatch Rest sound machine and night light | approx $70-$90 | baby on the way, registry | Check the registry first | Practical favorite. | Shop (search results with ratings and reviews): https://www.amazon.com/s?k=Hatch+Rest+sound+machine
+J03 | Closing / housewarming basket: local Dallas treats, doormat, plant | approx $50-$150 | just closed on a home, realtor or mortgage client | Include the closing date | Celebrates the milestone; check company gift policy for clients. | Shop (search results with ratings and reviews): https://www.google.com/search?q=Dallas+housewarming+gift+basket+local
+J04 | Graduation: Bellroy or leather padfolio + nice pen | approx $40-$90 | new grad, interviews, first job | Engrave initials | Useful in the first week of work. | Shop (search results with ratings and reviews): https://www.amazon.com/s?k=leather+padfolio+with+pen
+J05 | Sympathy: memorial tree planting or donation in their loved one's name | approx $30-$100 | loss, grief | Keep the note short and kind | Respectful and lasting. | Shop (search results with ratings and reviews): https://www.google.com/search?q=memorial+tree+planting+gift
+J06 | Wedding or baby: registry item | varies | wedding, baby shower | Add a handwritten note | Always check the registry first. | Shop (search results with ratings and reviews): https://www.google.com/search?q=find+a+registry
 
-G080 | Weighted blanket | $$$ ($60-$130) | Matches: trouble sleeping, stressed, cozy, reading, "always cold" | Why it works: comfort gift people rarely buy themselves.
-G081 | Candle subscription or luxury candle | $-$$ ($20-$60) | Matches: cozy, self-care, coworker, host gift, teacher | Why it works: safe, well-liked default.
-G082 | Indoor herb garden kit (self-watering) | $$ ($30-$75) | Matches: plants, cooking, apartment, "wants a garden" | Why it works: fresh herbs with no yard.
-G083 | Houseplant + nice planter | $-$$ ($20-$60) | Matches: plants, new apartment, plant parent, decor | Why it works: brightens a space; low maintenance options exist.
-G084 | Custom pet portrait (digital or canvas) | $$-$$$ ($40-$120) | Matches: dog/cat owner, "obsessed with their dog", pet passed away | Why it works: deeply personal and emotional.
-G085 | Luxury robe or slippers | $$ ($35-$75) | Matches: self-care, mom, new mom, cozy, spa | Why it works: daily comfort upgrade.
-G086 | Personalized address stamp or doormat | $$ ($30-$60) | Matches: new homeowners, just moved, housewarming, closing gift | Why it works: celebrates the new home specifically.
-G087 | Home cleaning service gift card | $$$ ($80-$150) | Matches: new parents, busy, "house is a mess", moving | Why it works: buys back time.
-G088 | Sunrise alarm clock | $$ ($35-$70) | Matches: hates mornings, night shift, trouble waking up | Why it works: gentler mornings.
-
-## BOOKS, LEARNING & GAMES
-
-G100 | Book from their favorite author/genre + bookmark | $ ($15-$30) | Matches: reading, book club, specific author mentioned | Why it works: thoughtful when tied to an author they named.
-G101 | Audiobook or reading subscription (3-6 months) | $$ ($30-$75) | Matches: commuter, busy, "no time to read", road trips | Why it works: reading while driving or working out.
-G102 | MasterClass / online course gift | $$$ ($120-$180/yr) | Matches: "wants to learn X", career growth, creative | Why it works: tied to a goal they mentioned.
-G103 | Board game (strategy or party) | $$ ($25-$60) | Matches: game night, friends, family, couples | Why it works: shared time together.
-G104 | 1,000-piece puzzle (custom photo option) | $ ($20-$40) | Matches: puzzles, grandparents, relaxing, family photo | Why it works: custom photo version is very personal.
-G105 | LEGO set for adults (botanical, architecture) | $$-$$$ ($40-$120) | Matches: LEGO, building, stress relief, architecture, flowers | Why it works: relaxing project that becomes decor.
-G106 | Language-learning subscription | $$ ($50-$90/yr) | Matches: "wants to learn Spanish/French", upcoming trip abroad | Why it works: directly supports a stated goal.
-G107 | Journal + nice pen set | $ ($20-$45) | Matches: journaling, writer, graduate, new job, planner | Why it works: encourages a habit they want.
-
-## STYLE & PERSONAL
-
-G120 | Personalized jewelry (initial or birthstone necklace) | $$-$$$ ($40-$150) | Matches: mom, partner, best friend, anniversary, Mother's Day | Why it works: sentimental and wearable daily.
-G121 | Quality leather wallet or card holder | $$ ($35-$75) | Matches: dad, partner, graduate, new job, "wallet falling apart" | Why it works: replaces a worn item.
-G122 | Watch (minimalist) | $$$-$$$$ ($100-$250) | Matches: graduation, promotion, milestone birthday | Why it works: classic milestone gift.
-G123 | Cozy sweatshirt from their college or team | $$ ($40-$70) | Matches: alumni, college football, sports fan, Baylor, SMU | Why it works: shows school or team pride.
-G124 | Skincare/spa set | $$ ($30-$75) | Matches: self-care, skincare, spa, stressed | Why it works: pampering they wouldn't buy themselves.
-G125 | Sunglasses (polarized) | $$-$$$ ($40-$150) | Matches: lake, boating, golf, driving, "broke their sunglasses" | Why it works: replaces something lost or broken.
-G126 | Monogrammed tote or weekender bag | $$-$$$ ($40-$120) | Matches: travel, teacher, nurse, weekend trips | Why it works: practical and personal.
-
-## EXPERIENCES
-
-G140 | Concert or show tickets (artist they mentioned) | $$$-$$$$ ($75-$250) | Matches: music, specific artist or band, theater, Broadway | Why it works: a memory, especially when you go together.
-G141 | Sports game tickets (their team) | $$$-$$$$ ($60-$250) | Matches: sports fan, Cowboys, Mavericks, Rangers, Stars, college team | Why it works: shared experience with their favorite team.
-G142 | Spa day / massage gift card | $$$ ($80-$150) | Matches: stressed, new mom, self-care, "back hurts" | Why it works: rest they won't schedule themselves.
-G143 | Pottery, painting, or wine-and-paint class | $$ ($40-$75) | Matches: creative, "wants to try pottery", date night, friends | Why it works: new skill plus a keepsake.
-G144 | Hot air balloon / flight lesson / indoor skydiving | $$$$ ($150-$300) | Matches: adventure, bucket list, aviation, thrill-seeker | Why it works: once-in-a-lifetime story.
-G145 | Restaurant gift card (their favorite spot) | $$-$$$ ($50-$150) | Matches: foodie, date night, "always talks about that restaurant" | Why it works: tied to a place they already love.
-G146 | Escape room or axe throwing for a group | $$ ($30-$50 per person) | Matches: friends, team building, competitive, birthday party | Why it works: fun group plan instead of a thing.
-
-## KIDS & TEENS (gift for a child, chosen by an adult)
-
-G160 | STEM building kit (robotics or circuits) | $$ ($30-$75) | Matches: kids 8-14, science, LEGO, curious | Why it works: educational and fun.
-G161 | Art supply set (markers, sketchbook) | $ ($20-$45) | Matches: drawing, creative kids, teens | Why it works: supports creativity.
-G162 | Kids' experience: zoo/aquarium membership | $$$ ($80-$150) | Matches: animals, families, "needs things to do on weekends" | Why it works: a year of outings.
-G163 | Sports gear for their sport (ball, glove, cleats bag) | $$ ($25-$70) | Matches: soccer, baseball, basketball kids | Why it works: supports their activity.
-
-## BABY, WEDDING & LIFE EVENTS
-
-G180 | Baby registry item or diaper fund contribution | $$-$$$ ($30-$150) | Matches: baby shower, new parents, pregnant friend | Why it works: gives what they actually need; check their registry first.
-G181 | Meal delivery gift card for new parents | $$$ ($75-$150) | Matches: new baby, surgery recovery, moving, grieving | Why it works: removes cooking during a hard stretch.
-G182 | Wedding registry item | varies | Matches: wedding, engagement | Why it works: always check the couple's registry before anything else.
-G183 | Custom star map / "night we met" print | $$ ($40-$80) | Matches: anniversary, engagement, couples, wedding | Why it works: marks a meaningful date.
-G184 | Graduation: professional padfolio + pen | $$ ($35-$75) | Matches: college graduate, new job, interviews | Why it works: useful the first week of work.
-G185 | Housewarming: closing gift basket (local treats, doormat) | $$-$$$ ($50-$150) | Matches: new homeowner, realtor client, mortgage client closing | Why it works: celebrates the milestone; personalize with local Dallas-area items.
-G186 | Sympathy: memorial plant or donation in their name | $$ ($30-$75) | Matches: loss, grief, pet passed away | Why it works: respectful and lasting.
-
-## LAST-MINUTE / DIGITAL (deliverable same day)
-
-G200 | Streaming subscription gift (3-12 months) | $$ ($30-$75) | Matches: TV, movies, "always talking about a show", last minute | Why it works: instant delivery by email.
-G201 | Food delivery gift card | $$ ($25-$75) | Matches: busy, college student, last minute | Why it works: instant and universally useful.
-G202 | Digital gift card to a favorite store | $$-$$$ ($25-$150) | Matches: hard to shop for, teens, last minute | Why it works: instant; add a personal note so it doesn't feel generic.
-G203 | Charitable donation in their name | $-$$$ (any) | Matches: "has everything", minimalist, causes they care about | Why it works: meaningful for people who don't want more stuff.
+==================================================
+SECTION K. LAST MINUTE (can be delivered or booked within 1-2 days)
+==================================================
+K01 | Experience booked online today (class, spa, tickets) with a printed "voucher" you design | varies | any, when the occasion is 0-3 days away | Print it and put it in a card | Feels planned, not last-minute. | Shop (search results with ratings and reviews): https://www.google.com/search?q=experience+gifts+near+me
+K02 | Digital subscription tied to a hint (MasterClass, Calm, Libro.fm audiobooks, Kindle Unlimited) | approx $15-$240 | goal or habit they mentioned | Name the specific class or book in the card | Instant delivery that still matches a hint. | Shop (search results with ratings and reviews): https://www.google.com/search?q=Libro.fm+gift+membership
+K03 | E-gift card to a store tied to a specific hint, with a plan for what to buy | approx $25-$150 | when the exact item can't arrive in time | Say exactly what it's for ("for new running headphones") | A gift card with a reason is still thoughtful. | Shop (search results with ratings and reviews): https://www.google.com/search?q=e-gift+cards
+K04 | Same-day local pickup: plant shop, bakery, bookstore | approx $20-$80 | local, last minute | Pick something tied to a hint | Physical and local, ready today. | Shop (search results with ratings and reviews): https://www.google.com/search?q=plant+shop+bakery+bookstore+near+me

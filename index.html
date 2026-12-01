@@ -65,6 +65,10 @@
   .profile-top h3{font-size:26px;margin:0}
   .chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:4px}
   .chip{font-size:13px;background:#f3f0f7;border-radius:20px;padding:3px 10px;color:var(--muted)}
+  .about{display:grid;grid-template-columns:1fr;gap:8px;margin:4px 0 6px}
+  .about label{display:grid;grid-template-columns:170px 1fr;align-items:center;gap:10px;font-size:14px;font-weight:600;color:#4a4660}
+  .about input{padding:7px 10px;font-size:14px}
+  @media (max-width:880px){.about label{grid-template-columns:1fr}}
   .hint-list{list-style:none;padding:0;margin:14px 0}
   .hint-list li{display:flex;gap:12px;align-items:flex-start;padding:10px 0;border-bottom:1px dashed var(--line)}
   .hint-date{font-size:12px;font-weight:600;color:var(--brand);background:var(--brand-soft);border-radius:8px;padding:3px 8px;white-space:nowrap}
@@ -117,9 +121,9 @@
     <div class="hint-demo" aria-hidden="true">
       <div class="bubble"><small>June · Mom</small>"My back is killing me after gardening."</div>
       <div class="bubble"><small>August · Mom</small>"I started playing pickleball with the girls!"</div>
-      <div class="arrow">▼ Mom's birthday · $75 budget</div>
-      <div class="pick"><span>1. Pickleball paddle set</span><b>$50–$90</b></div>
-      <div class="pick" style="margin-top:8px"><span>2. Compact massage gun</span><b>$70–$130</b></div>
+      <div class="arrow">▼ Mom's birthday · $75 · no candles, please</div>
+      <div class="pick"><span>1. Her own pickleball paddle + monogrammed cover</span><b>~$70</b></div>
+      <div class="pick" style="margin-top:8px"><span>2. Austin-roasted coffee + a photo from our trip</span><b>~$35</b></div>
     </div>
   </div>
 </div>
@@ -141,7 +145,7 @@
             <div><label>Relationship</label>
               <select id="fRel">
                 <option>partner</option><option>parent</option><option>sibling</option><option>friend</option>
-                <option>coworker</option><option>boss</option><option>child</option><option>client</option><option>other</option>
+                <option>grandparent</option><option>coworker</option><option>boss</option><option>child</option><option>client</option><option>other</option>
               </select></div>
             <div><label>Budget ($)</label><input id="fBudget" type="number" min="5" value="50"></div>
             <div><label>Occasion</label><input id="fOcc" value="Birthday"></div>
@@ -167,7 +171,7 @@
 
 <section id="how">
   <div class="wrap">
-    <div class="sec-head"><div><h2>Why Hintly</h2><p>Generic gift guides don't know your mom. Your hints do.</p></div></div>
+    <div class="sec-head"><div><h2>Why Hintly</h2><p>Built for busy people who buy for a lot of people every year and want every gift to feel personal. Generic gift guides don't know your mom. Your hints do.</p></div></div>
     <div class="why">
       <div class="panel"><div class="num">1</div><h3>Capture hints all year</h3><p>People mention wants months before the occasion. Hintly saves them with the month you heard them, so they're still there when the birthday comes.</p></div>
       <div class="panel"><div class="num">2</div><h3>AI reads between the lines</h3><p>"My wallet is falling apart" becomes a wallet. The AI turns complaints, new hobbies and goals into gift ideas a keyword search would miss.</p></div>
@@ -184,7 +188,7 @@
 const CHAT_SHARE_URL = "https://share.chatling.ai/s/cmh3qvjmaLSW2Qp"; // backup full-page link
 
 const COLORS = ["#d9485f","#5b6cf0","#2f9e6e","#f29e4c","#8e5bd9","#1aa3b8"];
-const KEY = "hintly_people_v1";
+const KEY = "hintly_people_v2";
 
 function nextDate(mmdd){ // mmdd = "MM-DD"
   const now = new Date(); now.setHours(0,0,0,0);
@@ -199,18 +203,42 @@ function plusDays(n){ const d=new Date(); d.setDate(d.getDate()+n); return Strin
 
 function demoPeople(){
   return [
-    {id:1,name:"Mom",rel:"parent",occasion:"Birthday",date:plusDays(12),budget:75,hints:[
+    {id:1,name:"Mom",rel:"parent",occasion:"Birthday",date:plusDays(12),budget:75,
+      loves:"Gardening, her book club, good coffee",
+      avoid:"Candles (she has dozens). Nothing that feels like an 'age' gift",
+      past:"Robe (last Christmas), photo calendar (last birthday)",
+      hints:[
       {m:"Jun",t:"Said her back hurts after gardening all weekend"},
-      {m:"Aug",t:"Started playing pickleball with her friends, borrowing a paddle"},
+      {m:"Aug",t:"Started playing pickleball with her friends, still borrowing a paddle"},
       {m:"Oct",t:"Still talks about the coffee from our Austin trip"}]},
-    {id:2,name:"Jake",rel:"friend",occasion:"Birthday",date:plusDays(2),budget:40,hints:[
+    {id:2,name:"Jake",rel:"friend",occasion:"Birthday",date:plusDays(2),budget:40,
+      loves:"Running, true-crime podcasts, Texas Rangers",
+      avoid:"Clothes (picky about fit)",
+      past:"Topgolf night (last year)",
+      hints:[
       {m:"Sep",t:"Lost his AirPods at the gym again"},
-      {m:"Oct",t:"Training for his first half marathon in the spring"}]},
-    {id:3,name:"Dad",rel:"parent",occasion:"Christmas",date:"12-25",budget:100,hints:[
+      {m:"Oct",t:"Training for his first half marathon in the spring"},
+      {m:"Nov",t:"Complained he has to run holding his phone"}]},
+    {id:3,name:"Dad",rel:"parent",occasion:"Christmas",date:"12-25",budget:100,
+      loves:"Smoking brisket, Rangers baseball, weekend golf",
+      avoid:"Already has a MEATER thermometer and too many golf shirts",
+      past:"Golf shirt (last Christmas), grill tool set",
+      hints:[
       {m:"Jul",t:"Complained his wallet is falling apart"},
-      {m:"Sep",t:"Got really into smoking brisket on weekends"},
-      {m:"Nov",t:"Wants to take Mom to a Rangers game next season"}]},
-    {id:4,name:"Priya",rel:"coworker",occasion:"Secret Santa",date:"12-18",budget:25,hints:[
+      {m:"Sep",t:"Smoking a brisket almost every weekend now"},
+      {m:"Nov",t:"Said he wants to take Mom to a Rangers game next season"}]},
+    {id:4,name:"Grandma Rose",rel:"grandparent",occasion:"Christmas",date:"12-25",budget:120,
+      loves:"Telling stories about growing up on the farm, family photos",
+      avoid:"Says she doesn't want 'more stuff'",
+      past:"Framed family photo (last year)",
+      hints:[
+      {m:"Aug",t:"Said she wishes the grandkids called more"},
+      {m:"Nov",t:"At Thanksgiving told stories about Grandpa nobody had heard before"}]},
+    {id:5,name:"Priya",rel:"coworker",occasion:"Secret Santa",date:"12-18",budget:25,
+      loves:"Spicy food, cozy things",
+      avoid:"",
+      past:"",
+      hints:[
       {m:"Nov",t:"Just moved into her first apartment and wants plants but has no yard"}]}
   ];
 }
@@ -241,7 +269,12 @@ function renderList(){
 function promptFor(p){
   const d=daysUntil(p.date);
   const hints=p.hints.length? p.hints.map(h=>"("+h.m+") "+h.t).join("; ") : "none saved yet";
-  return "Person: "+p.name+" | Relationship: "+p.rel+" | Occasion: "+p.occasion+" on "+fmtDate(p.date)+" ("+d+" days away) | Budget: $"+p.budget+" | Saved hints: "+hints;
+  const parts=["Person: "+p.name,"Relationship: "+p.rel,"Occasion: "+p.occasion+" on "+fmtDate(p.date)+" ("+d+" days away)","Budget: $"+p.budget];
+  if(p.loves) parts.push("Loves: "+p.loves);
+  if(p.avoid) parts.push("Avoid / already has: "+p.avoid);
+  if(p.past) parts.push("Past gifts: "+p.past);
+  parts.push("Saved hints: "+hints);
+  return parts.join(" | ");
 }
 
 function toast(msg){ const t=document.getElementById("toast"); t.textContent=msg; t.classList.add("show"); setTimeout(()=>t.classList.remove("show"),2600); }
@@ -275,7 +308,14 @@ function renderProfile(){
       el("span",{class:"chip"},"Budget $"+p.budget), el("span",{class:"chip"},d+" days away"))),
     el("button",{class:"x",title:"Remove person",style:"margin-left:auto",onclick:()=>{ people=people.filter(x=>x.id!==p.id); activeId=(people[0]||{}).id; save(); render(); }},"×")));
 
-  box.append(el("h3",{style:"font-size:17px;margin-top:6px"},"Saved hints"));
+  const about=el("div",{class:"about"});
+  [["loves","❤️ Loves","Hobbies, favorite things, places"],["avoid","🚫 Avoid / already has","So you never buy a repeat"],["past","🎁 Past gifts","What you gave before"]].forEach(([k,label,ph])=>{
+    const inp=el("input",{value:p[k]||"",placeholder:ph});
+    inp.addEventListener("change",()=>{p[k]=inp.value.trim();save();renderPreview(p);});
+    about.append(el("label",{},el("span",{},label),inp));
+  });
+  box.append(about);
+  box.append(el("h3",{style:"font-size:17px;margin-top:14px"},"Saved hints"));
   const ul=el("ul",{class:"hint-list"});
   if(!p.hints.length) ul.append(el("li",{},el("span",{class:"hint-text",style:"color:var(--muted)"},"No hints yet. Add the next thing they mention wanting.")));
   p.hints.forEach((h,i)=>ul.append(el("li",{}, el("span",{class:"hint-date"},h.m), el("span",{class:"hint-text"},h.t),
@@ -289,13 +329,14 @@ function renderProfile(){
 
   const ai=el("div",{class:"ai-box"},
     el("h4",{},"✨ Get gift ideas for "+p.name),
-    el("p",{},"Hintly sends these hints, the budget and the date to the AI assistant, which ranks 3 gifts from the curated catalog."),
-    el("div",{class:"prompt-preview"},promptFor(p)),
+    el("p",{},"Sends everything you know about them (hints, loves, what to avoid, past gifts, budget and timing) to the AI, which reads the person first, then picks 3 gifts from Hintly's curated catalog."),
+    el("div",{class:"prompt-preview",id:"preview"},promptFor(p)),
     el("button",{class:"btn",onclick:()=>askAI(p)},"✨ Get gift ideas"));
   if(d<=3) ai.insertBefore(el("p",{style:"color:#a86b00;font-weight:600"},"⏰ Only "+d+" day(s) left. The assistant will favor last-minute and digital gifts."), ai.children[2]);
   box.append(ai);
 }
 
+function renderPreview(p){ const e=document.getElementById("preview"); if(e) e.textContent=promptFor(p); }
 function render(){ renderList(); renderProfile(); }
 
 document.getElementById("showAdd").onclick=()=>{ const f=document.getElementById("addForm"); f.style.display=f.style.display==="none"?"block":"none"; };
@@ -303,7 +344,7 @@ document.getElementById("addForm").onsubmit=e=>{
   e.preventDefault();
   const dt=document.getElementById("fDate").value; // yyyy-mm-dd
   const p={id:Date.now(),name:document.getElementById("fName").value.trim(),rel:document.getElementById("fRel").value,
-    occasion:document.getElementById("fOcc").value.trim()||"Birthday",date:dt.slice(5),budget:Number(document.getElementById("fBudget").value)||50,hints:[]};
+    occasion:document.getElementById("fOcc").value.trim()||"Birthday",date:dt.slice(5),budget:Number(document.getElementById("fBudget").value)||50,loves:"",avoid:"",past:"",hints:[]};
   people.push(p); activeId=p.id; save(); e.target.reset(); e.target.style.display="none"; render();
 };
 document.getElementById("resetDemo").onclick=()=>{ people=demoPeople(); activeId=2; save(); render(); toast("Demo people restored."); };
