@@ -117,7 +117,7 @@
     <div class="hint-demo" aria-hidden="true">
       <div class="bubble"><small>June · Mom</small>"My back is killing me after gardening."</div>
       <div class="bubble"><small>August · Mom</small>"I started playing pickleball with the girls!"</div>
-      <div class="arrow">▼ March 3 · Mom's birthday · $75 budget</div>
+      <div class="arrow">▼ Mom's birthday · $75 budget</div>
       <div class="pick"><span>1. Pickleball paddle set</span><b>$50–$90</b></div>
       <div class="pick" style="margin-top:8px"><span>2. Compact massage gun</span><b>$70–$130</b></div>
     </div>
@@ -158,7 +158,7 @@
       <div class="panel" style="display:flex;align-items:center;gap:16px;flex-wrap:wrap">
         <div style="font-size:34px">💬</div>
         <div style="flex:1;min-width:240px"><h3 style="margin-bottom:4px">Hintly gift assistant</h3>
-          <div style="color:var(--muted);font-size:15px">Click <b>Get gift ideas</b> on anyone above and their hints are sent to the assistant automatically. Then type <b>go</b>. You can also just chat with it and describe someone.</div></div>
+          <div style="color:var(--muted);font-size:15px">Click <b>Get gift ideas</b> on anyone above and their hints, budget and date go straight to the assistant. You can also open it and describe anyone in your own words.</div></div>
         <button class="btn" id="openChat">Open the assistant</button>
       </div>
     </div>
@@ -252,14 +252,13 @@ function openChat(){
   window.open(CHAT_SHARE_URL,"_blank");
 }
 async function askAI(p){
-  const text=promptFor(p);
-  try{ await navigator.clipboard.writeText(text); }catch(e){}
-  if(chatReady()){
-    window.Chatling.setVariables({gift_profile:text}, function(ok){
-      window.Chatling.open();
-      toast(ok ? p.name+"'s hints were sent. Type \"go\" in the chat." : "Paste the copied profile into the chat.");
-    });
+  const msg="Give me 3 gift ideas for this person. "+promptFor(p);
+  if(chatReady() && typeof window.Chatling.sendMessage==="function"){
+    window.Chatling.open();
+    setTimeout(()=>window.Chatling.sendMessage(msg), 600);
+    toast("Sent "+p.name+"'s hints to the gift assistant.");
   } else {
+    try{ await navigator.clipboard.writeText(msg); }catch(e){}
     window.open(CHAT_SHARE_URL,"_blank");
     toast("Profile copied. Paste it into the assistant.");
   }

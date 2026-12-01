@@ -6,7 +6,7 @@ Hintly is a GenAI gift-memory app. People mention things they want all year, and
 
 ## How it works
 - **App (this repo, GitHub Pages):** people profiles, saved hints, and upcoming-occasion countdowns. Data is stored in the visitor's browser.
-- **AI assistant (Chatling AI agent, embedded):** receives the selected person's profile through a widget variable (`gift_profile`) and answers using retrieval (RAG) over Hintly's knowledge base.
+- **AI assistant (Chatling AI agent, embedded):** receives the selected person's profile (sent with the widget SDK's `sendMessage` when the user clicks Get gift ideas) and answers using retrieval (RAG) over Hintly's knowledge base.
 - **Knowledge base:** `kb_gift_catalog.txt` (curated gift catalog with IDs, price ranges, matching hints and reasons) and `kb_occasions_and_rules.txt` (hint interpretation, budget rules, occasion calendar, shipping lead times, etiquette). The agent is limited to the knowledge base so it does not invent products.
 
 ## Why GenAI
